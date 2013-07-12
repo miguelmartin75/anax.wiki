@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the official [anax] wiki, here you may find tutorials and other useful information about the library.
 
 [anax], inspired by the famous [Artemis] library, is a library to provide a generic entity system to the C++ language.
