@@ -2,11 +2,11 @@ Welcome to the official [anax] wiki, here you may find tutorials and other usefu
 
 [anax], inspired by the famous [Artemis] library, is a library to provide a generic entity system to the C++ language.
 
-## Found Any Mistakes?
+# Found Any Mistakes?
 
 If you've found a mistake, I would highly appreciate it [submit](https://github.com/miguelishawt/anax/issues) the issue (or you could fix it yourself). This applies to the wiki, documentation and the code itself.
 
-## Contact
+# Contact
 
 You may contact the author of the library, via:
 
