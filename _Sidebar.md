@@ -6,3 +6,4 @@
 	- [Using the Library](Tutorial - Using the Library.md)
 	- [Creating a SHUMP](Tutorial - Creating a SHUMP.md)
 - [[Documentation]]
+- [[FAQ]]
