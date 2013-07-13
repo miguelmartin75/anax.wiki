@@ -24,7 +24,7 @@ The [Artemis Framework](http://gamadu.com/artemis/index.html) also oringially sp
 
 # What is an Entity System?
 
-[Here](What-is-an-Entity-System.md) is your answer.
+[Here](What-is-an-Entity-System) is your answer.
 
 # How do I seralize my entities?
 
