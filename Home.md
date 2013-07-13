@@ -6,12 +6,6 @@ Welcome to the official [anax] wiki, here you may find tutorials and other usefu
 
 If you've found a mistake, I would highly appreciate it [submit] the issue (or you could fix it yourself). This applies to the wiki, documentation and the code itself.
 
-# Contact
-
-You may contact the author of the library, via:
-
-- Email: [miguel.martin.7.5@hotmail.com](mailto:miguel.martin7.5@hotmail.com).
-
 [submit]: https://github.com/miguelishawt/anax/issues
 [anax]: https://github.com/miguelishawt/anax
 [Artemis]: http://gamadu.com/artemis/
