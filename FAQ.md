@@ -1,3 +1,14 @@
+# Contents
+	
+	1. Who made this library?
+	2. What inspired you to make this library?
+	3. What is an Entity System
+	4. How do I seralize my entities?
+	
+	
+TODO: put quick links to the questions
+
+
 # Who made this library?
 
 Miguel Martin (me) is the original author of this library. You may contact him by email: [miguel.martin.7.5@hotmail.com](mailto:miguel.martin7.5@hotmail.com).
@@ -13,7 +24,7 @@ The [Artemis Framework](http://gamadu.com/artemis/index.html) also oringially sp
 
 # What is an Entity System?
 
-[Here](What is an Entity System.md) is your answer.
+[Here](What-is-an-Entity-System.md) is your answer.
 
 # How do I seralize my entities?
 
