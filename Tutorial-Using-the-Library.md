@@ -1,5 +1,3 @@
-# Description
-
 This tutorial will teach you the basics about how to use the library. This tutorial will assume that we are using the `namespace anax`, since that is where all the code for the anax library is located. 
 
 # Worlds
@@ -202,39 +200,39 @@ To provide what type of `Entity` objects you would like to process, you set the 
 
 For example, in our movement system it requires entities with position and velocity components, here's what it might look like:
 
-	
-    class MovementSystem
-       	: public System<MovementSystem>
-     {
-     public:
-    		
-    		MovementSystem()
-               : Base(anax::ComponentFilter).requires<PositionComponent>().requires<VelocityComponent>())
-          	{
-          	}
-			
-			void update(double deltaTime)
-			{
-				auto entities = getEntities();
-				
-				for(auto i : entities)
-				{
-					process(*i, deltaTime);
-				}
-			}
 
-     private:
+```c++
+class MovementSystem
+    : public System<MovementSystem>
+{
+public:
+    		
+     MovementSystem()
+         : Base(anax::ComponentFilter).requires<PositionComponent>().requires<VelocityComponent>())
+     {
+     }
+			
+    void update(double deltaTime)
+    {
+        auto entities = getEntities();
+				
+        for(auto i : entities)
+        {
+            process(*i, deltaTime);
+        }
+    }
+
+private:
     
-          void process(Entity& e, double deltaTime)
-          {
-               PositionComponent* positionComp = e.getComponent<PositionComponent>();
-               VelocityComponent* velocityComp = e.getComponent<VelocityComponent>();
+    void process(Entity& e, double deltaTime)
+    {
+        PositionComponent* positionComp = e.getComponent<PositionComponent>();
+        VelocityComponent* velocityComp = e.getComponent<VelocityComponent>();
         		
-               // translate the object
-               positionComp->position += velocityComp->velocity * deltaTime;
-          }
-     };
-}
+        // translate the object
+        positionComp->position += velocityComp->velocity * deltaTime;
+    }
+};
 ```
 
 ### Retrieving the Filtered Entities within the System
@@ -258,7 +256,7 @@ To add a system to a World object, you simply call the method: `addSystem`. Note
 
 #### EXAMPLE
 
-```cpp
+```c++
 SomeSystem mySystem;
 World.addSystem(mySystem);
 ```
@@ -269,7 +267,7 @@ To remove an EntitySystem from a World, simply call the method: `removeSystem` o
 
 ### EXAMPLE
 
-```cpp
+```c++
 world.removeSystem(someEntitySystem);
 // or
 World.removeSystem<SomeEntitySystemType>();
