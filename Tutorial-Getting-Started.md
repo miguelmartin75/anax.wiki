@@ -36,4 +36,4 @@ All classes are located in the `anax` namespace.
 
 # Moving On
 
-Now that you have the library installed, you should checkout the [next](Tutorial - Using the Library.md) tutorial.
+Now that you have the library installed, you should checkout the [next](Tutorial-Using-the-Library) tutorial.
