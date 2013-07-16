@@ -14,4 +14,4 @@ Instead of downloading the documentation from the [downloads](https://bitbucket.
 
 # Help out with the Documentation
 
-You are more than welcome to help out with writing/fixing the documentation in the code. Alternatively you can add grammar/spelling issues [here](https://bitbucket.org/miguelishawt/anax-entity-system/issues) (especially if some specific things don't make any sense).
+You are more than welcome to help out with writing/fixing the documentation in the code. Alternatively you can add grammar/spelling issues [here](https://github.com/miguelishawt/anax/issues) (especially if some things don't make any sense).
