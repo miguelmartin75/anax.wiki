@@ -1,4 +1,4 @@
-This tutorial will teach you the basics about how to use the library. This tutorial will assume that we are using the `namespace anax`, since that is where all the code for the anax library is located. 
+This page will teach you the basics about on how to use the anax library. In this tutorial, we will be using the `namespace anax`, since that is where all the code for the anax library is located.
 
 # Worlds
 
