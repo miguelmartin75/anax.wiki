@@ -3,11 +3,7 @@
 	1. Who made this library?
 	2. What inspired you to make this library?
 	3. What is an Entity System
-	4. How do I seralize my entities?
-	
-	
-TODO: put quick links to the questions
-
+	4. How do I serialize my entities?
 
 # Who made this library?
 
@@ -26,10 +22,9 @@ The [Artemis Framework](http://gamadu.com/artemis/index.html) also oringially sp
 
 [Here](What-is-an-Entity-System) is your answer.
 
-# How do I seralize my entities?
+# How do I serialize my entities?
 
-The anax library is more of a "bare-bones" library to give you a foundation to work upon. To serelaise your entities, you should serealise your components, which you can do by using libraries. Such as:
+The anax library is more of a "bare-bones" library to give you a foundation to work upon. To serelaise your entities, you should serialize your components, which you can do by using libraries. Such as:
 
 - [cereal](http://uscilab.github.io/cereal/index.html)
 - [Boost.Serialization](http://www.boost.org/doc/libs/1_54_0/libs/serialization/doc/index.html)
-
