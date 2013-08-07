@@ -13,6 +13,6 @@ Instead of downloading the documentation from the [downloads] section, I suggest
 
 You are more than welcome to help out with writing/fixing the documentation in the code. Alternatively you can add grammar/spelling issues [here](issues) (especially if some things don't make any sense).
 
-[issues]: http://www.doxygen.org/
+[issues]: https://github.com/miguelishawt/anax/issues
 [doxygen]: http://www.doxygen.org/
 [downloads]: http://www.google.com
