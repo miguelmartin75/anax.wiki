@@ -2,8 +2,8 @@ Welcome to the tutorials section of this wiki, where you can find various tutori
 
 It is recommended to read these two pages before you start reading tutorials on this page.
 
-- [Getting Started](Getting-Started)
-- [Using the Library](Using-the-Library)
+- [[Getting Started]]
+- [[Using the Library]]
 
 
 # Written Tutorials
