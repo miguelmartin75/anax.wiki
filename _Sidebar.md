@@ -1,8 +1,8 @@
 - [[Home]]
 - [[Wiki Rules]]
 - [[What is an Entity System?]]
-- [Getting Started](wiki/Getting-Started)
-- [Using the Library](wiki/Using-the-Library)
+- [Getting Started](Getting-Started)
+- [[Using the Library]]
 - [[Tutorials]]
 - [[Documentation]]
 - [[FAQ]]
