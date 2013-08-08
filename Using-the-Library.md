@@ -12,7 +12,7 @@ To create a World object, you simply create one as you would with any other norm
 World world_on_stack;
 
 // Allocation on the heap
-World* world_on_heap = new WoWorldrld;
+World* world_on_heap = new World;
 ```
 
 ## Using a World Object
@@ -74,7 +74,8 @@ A component is an object that stores data for an Entity, all components are inhe
 
 ## Defining a Component
 
-To define your own component, you must publicly derive from the class `Component<T>`, where T is your component type.
+To define your own component, you must publicly derive from the class `Component<T>`, where T is your component type. This follows the [curiously recurring template pattern](CPTP).
+
 
 ```c++
 class VelocityComponent
@@ -184,7 +185,7 @@ There are no methods to update/process the entities within a system. A system is
 
 ### Defining your own System
 
-To define a system, you must publicly derive from `System<T>`, where T is the system you are defining.
+To define a system, you must publicly derive from `System<T>`, where T is the system you are defining. This follows the [curiously recurring template pattern](CPTP).
 
 ```c++
 class MovementSystem
@@ -276,3 +277,6 @@ World.removeSystem<SomeEntitySystemType>();
 
 ># NOTES
 >There is no possible way to determine when a entity is destroyed/created by "notification". The reason behind this, is because I did not see any benefit from doing so. I may or may not add this in the future if it is really necessary. Or I may have it optional, just incase someone really needs it for a specific type of game. Even then, they themselves could do the signalling of when an entity is destroyed/created.
+
+
+[CPTP]: http://en.wikipedia.org/wiki/Curiously_recurring_template_pattern
