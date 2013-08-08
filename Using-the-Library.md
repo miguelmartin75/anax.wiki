@@ -209,7 +209,7 @@ class MovementSystem
 public:
     		
      MovementSystem()
-         : Base(anax::ComponentFilter).requires<PositionComponent>().requires<VelocityComponent>())
+         : Base(anax::ComponentFilter).requires<PositionComponent, VelocityComponent>())
      {
      }
 			
