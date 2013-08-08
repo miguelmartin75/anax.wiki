@@ -180,7 +180,6 @@ entity.deactivate();
 
 A system is where all the magic happens; it defines logic for particular parts of your game. For example, a MovementSystem might move entities with Velocity and Position components.
 
-
 There are no methods to update/process the entities within a system. A system is merely a "hard-coded container" that contains entities with specific components. You can of course, add custom methods within the system to update/process the entities (which you probably will want to do).
 
 ### Defining your own System
@@ -264,16 +263,13 @@ World.addSystem(mySystem);
 
 ### Removing a System from a World
 
-To remove an EntitySystem from a World, simply call the method: `removeSystem` or `removeSystem<T>()`, where T is the type of system to remove. Note that since the World owns an EntitySystem, this will destroy the EntitySystem object that you pass into the function.
+To remove an EntitySystem from a World, simply call the method: `removeSystem<T>()`, where T is the type of system to remove.
 
 ### EXAMPLE
 
 ```c++
-world.removeSystem(someEntitySystem);
-// or
 World.removeSystem<SomeEntitySystemType>();
 ```
-
 
 ># NOTES
 >There is no possible way to determine when a entity is destroyed/created by "notification". The reason behind this, is because I did not see any benefit from doing so. I may or may not add this in the future if it is really necessary. Or I may have it optional, just incase someone really needs it for a specific type of game. Even then, they themselves could do the signalling of when an entity is destroyed/created.
