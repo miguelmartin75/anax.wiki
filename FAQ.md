@@ -24,7 +24,7 @@ The [Artemis Framework](http://gamadu.com/artemis/index.html) also oringially sp
 
 # How do I serialize my entities?
 
-The anax library is more of a "bare-bones" library to give you a foundation to work upon. To serelaise your entities, you should serialize your components, which you can do by using libraries. Such as:
+Serialisation is yet to come. In the mean time, you can try to serialise on your own, using libraries, such as:
 
 - [cereal](http://uscilab.github.io/cereal/index.html)
 - [Boost.Serialization](http://www.boost.org/doc/libs/1_54_0/libs/serialization/doc/index.html)
