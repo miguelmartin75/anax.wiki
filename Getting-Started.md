@@ -20,7 +20,7 @@ Where the directory build can be anything you wish, it just contains all tempora
 > #### **NOTES:**
 > 1. This will be different to Windows, as instead of using sudo you just have to run the command line as an administrator.
 > 2. For Windows, you may also have to use the Visual Studio command line in order for it to build.
-This is just a simple way to install/build the library, you can use the GUI of CMake, pass arguments to cmake or use the CMake command line tool (ccmake) if you wish.
+This is just a simple way to install/build the library, you can use the GUI of CMake, pass arguments to cmake or use the CMake command line tool (`ccmake`) if you wish.
 > 3. If you generate project files then you will obviously not be able to `make`
 
 The build options can be more customized, using the GUI of CMake, command line tool (ccmake), or by passing arguments to cmake. To change a variable in CMake through an argument, use the following syntax:
@@ -36,7 +36,7 @@ Here are the available variables for the library's build:
 - `ANAX_USE_VARIADIC_TEMPLATES`
     - A boolean to determine whether or not to enable the use of variadic templates where appropriate in the library (`ON` by default)
 - `ANAX_VIRTUAL_DTORS_IN_COMPONENT`
-    - A boolean to determine whether or not to have virtual destructors within each component (`OFF by default)
+    - A boolean to determine whether or not to have virtual destructors within each component (`OFF` by default)
 - `BUILD_SHARED_LIBS`
     - A boolean to represent whether to build shared libs (`ON` by default)
 - `BUILD_TESTS`*
@@ -46,7 +46,7 @@ Here are the available variables for the library's build:
 
 *To run the tests, simply use the following command(s):
 
-   make test
+    make test
     
 # Including the library
 
