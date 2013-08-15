@@ -6,18 +6,48 @@ To compile, install, and use anax, the following libraries and C++ support is re
 
 # Building the Library
 
-Unfortunately, at this time, this library does _not_ use [CMake](http://www.cmake.org/), since I currently do not know how to use it. Therefore you currently have these options:
+To install and build the library, you can use CMake or your own method of installation. However, it is recommended that you do use CMake.
 
-1. Build the project with your own method (i.e. makefile, project files)
-2. Include the source files (under the `include/` and `src/` directories) into your project
+To build using CMake, use the following commands:
 
-Either of these methods should work. Please note for the second method, you must have a search path to the `include/` directory.
+    mkdir build
+    cd build
+    cmake ..
+    sudo make install
 
-### **NOTES**
-> 
-> 1. It is worth mentioning that I do have an Xcode project (since I develop with a Mac) within the repo at this current time of version 0.2, you could use that. However I must mention that build settings may not work. If it doesn't check the build settings and look at the include/library search file paths settings, and change them to the directory in which boost library is located on your machine.
-> 2. I __will__ add support for CMake, or an alternative automatic building system for this library
+Where the directory build can be anything you wish, it just contains all temporary files CMake creates.
 
+> #### **NOTES:**
+> 1. This will be different to Windows, as instead of using sudo you just have to run the command line as an administrator.
+> 2. For Windows, you may also have to use the Visual Studio command line in order for it to build.
+This is just a simple way to install/build the library, you can use the GUI of CMake, pass arguments to cmake or use the CMake command line tool (ccmake) if you wish.
+> 3. If you generate project files then you will obviously not be able to `make`
+
+The build options can be more customized, using the GUI of CMake, command line tool (ccmake), or by passing arguments to cmake. To change a variable in CMake through an argument, use the following syntax:
+
+    -D<variable-name>=<value>
+
+Where `<variable-name>` is the name of the variable and `<value>` is the value you wish to set it. You may also want to take note of the `CMAKE_BUILD_TYPE` variable, it is a string, which is by default "Debug".
+
+Here are the available variables for the library's build:
+
+- `ANAX_32_BIT_ENTITY_IDS`
+    - A boolean to determine if you wish to use 32 bit entity IDs instead of 64 bits (`OFF` by default)
+- `ANAX_USE_VARIADIC_TEMPLATES`
+    - A boolean to determine whether or not to enable the use of variadic templates where appropriate in the library (`ON` by default)
+- `ANAX_VIRTUAL_DTORS_IN_COMPONENT`
+    - A boolean to determine whether or not to have virtual destructors within each component (`OFF by default)
+- `BUILD_SHARED_LIBS`
+    - A boolean to represent whether to build shared libs (`ON` by default)
+- `BUILD_TESTS`*
+    - A boolean to determine if you wish to build tests or not (`OFF` by default)
+-  `Boost_DIR`
+    - A string that contains the file path to your boost library (note: this is found automatically for you)
+
+*To run the tests, simply use the following command(s):
+
+   make test
+    
 # Including the library
 
 To include the core of the library, please just use the following line:
@@ -26,10 +56,7 @@ To include the core of the library, please just use the following line:
 #include <anax/anax.hpp>
 ```
 
-All classes are located in the `anax` namespace. If you require a part of the library, but not all of it, you may do so. For example, when defining a component type in a separate class:
+All classes are located in the `anax` namespace. If you require a part of the library, but not all of it, you may do so. For example, when defining a component type in a separate class, you should `#include <anax/Component.hpp>`.
 
-```c++
-#include <anax/Component.hpp>
-```
-
-Would be necessary.
+> #### **NOTE:**
+> Do **not** include any header files from the `detail` directory, unless you specifically know what you're doing. There is no need to explicitly `#include` anything from it.
