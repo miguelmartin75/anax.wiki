@@ -242,9 +242,9 @@ There are multiple overridable (virtual) methods, within the System class, to de
 - `onEntityAdded` - occurs when an Entity is added
 - `onEntityRemoved` - occurs when an Entity is removed
 
-### Attaching a System to a World
+### Adding a System to a World
 
-To add a system to a World object, you simply call the method: `attachToWorld` from the system.
+To add a system to a World object, you simply call the method: `addSystem` from the world.
 
 > ### **NOTES**
 > 1. You can only attach one type of system to a world
@@ -254,17 +254,16 @@ To add a system to a World object, you simply call the method: `attachToWorld` f
 
 ```c++
 SomeSystem mySystem;
-mySystem.attachToWorld(world);
+world.addSystem(mySystem);
 ```
 
-### Detaching a System from a World
+### Removing a System from a World
 
-To remove a system from a world, simply call the method: `detachFromWorld()` from the system, `detachSystem<T>`, or deatachSystem(T* system)` from the world, where T is the type of system to remove.
+To remove a system from a world, simply call the method: `removeSystem<T>` from the world, where T is the type of system to remove.
 
 ### EXAMPLE
 
 ```c++
-mySystem.detachFromWorld();
 World.removeSystem<SomeEntitySystemType>();
 ```
 
