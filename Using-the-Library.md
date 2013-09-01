@@ -128,8 +128,7 @@ entity.removeComponent(someComponentPtr);
 
 ### Determining whether an Entity contains a Component
 
----
-To determine whether an `Entity` contains a `Component`, you simply call the ```containsComponent` method for the Entity. `containsComponent` has the same syntax as `removeComponent` method.
+To determine whether an `Entity` contains a `Component`, you simply call the `containsComponent` method for the Entity. `containsComponent` has the same syntax as `removeComponent` method.
 
 #### EXAMPLES
 
