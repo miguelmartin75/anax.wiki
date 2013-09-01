@@ -62,7 +62,7 @@ Here are some common functions you will use with an Entity:
 > ### **NOTE**
 > These functions will be described in greater depth further along this tutorial.
 
-## Removing Entities from a World
+## Killing Entities
 
 To remove an entity from a world, you must kill it. You may kill an entity by calling `kill` on the entity or by calling `killEntity` on the world. Alternatively you may remove all components from the Entity, deactivate it and re-use it for another entity in your world.
 
@@ -134,16 +134,14 @@ To determine whether an `Entity` contains a `Component`, you simply call the ```
 #### EXAMPLES
 
 Determining if a Component exists by type:
-```
-#!cpp
+```c++
 if(entity->containsComponent<VelocityComponent>())
 {
     // ... do something with the velocity component
 }
 ```
 Determining if a Component exists by passing it in as a parameter:
-```
-#!cpp
+```c++
 if(entity->containsComponent(someComponentPtr))
 {
      // .. do something
@@ -171,7 +169,7 @@ Entities will not be attached to any other systems, until the next frame (when `
 
 Sometimes you might want to deactivate an Entity, to make objects disappear for some period of time. To deactivate an Entity, you simply call the method: `deactivate()`. Much like `kill` and `activate`, entities will not be deactivated until the next time `refresh` is called.
 
-```cpp
+```c++
 entity.deactivate();
 // Now the entity's components will not be touched by any systems
 ```
@@ -199,7 +197,6 @@ class MovementSystem
 To provide what type of `Entity` objects you would like to process, you set the `ComponentFilter` of the system. You can only do this in the constructor, as it is read-only for all other classes (including the base class). Thus, you must call parent's constructor and pass a `ComponentFilter` object by value. A neat little typedef for the base system class is defined, it is called `Base`. This way you do not have to type `System<X>(…)` for every system you have.
 
 For example, in our movement system it requires entities with position and velocity components, here's what it might look like:
-
 
 ```c++
 class MovementSystem
@@ -246,28 +243,29 @@ There are multiple overridable (virtual) methods, within the System class, to de
 - `onEntityAdded` - occurs when an Entity is added
 - `onEntityRemoved` - occurs when an Entity is removed
 
+### Attaching a System to a World
 
-### Adding a System to a World
+To add a system to a World object, you simply call the method: `attachToWorld` from the system.
 
-To add a system to a World object, you simply call the method: `addSystem`. Note that once you add a system to a World, you cannot add the type of system (you _will_ get a run-time error; an assertion) to other World objects. 
-
-> ### **NOTE**
-> No memory is managed for you.
+> ### **NOTES**
+> 1. You can only attach one type of system to a world
+> 2. No memory is managed for you.
 
 #### EXAMPLE
 
 ```c++
 SomeSystem mySystem;
-World.addSystem(mySystem);
+mySystem.attachToWorld(world);
 ```
 
-### Removing a System from a World
+### Detaching a System from a World
 
-To remove an EntitySystem from a World, simply call the method: `removeSystem<T>()`, where T is the type of system to remove.
+To remove a system from a world, simply call the method: `detachFromWorld()` from the system, `detachSystem<T>`, or deatachSystem(T* system)` from the world, where T is the type of system to remove.
 
 ### EXAMPLE
 
 ```c++
+mySystem.detachFromWorld();
 World.removeSystem<SomeEntitySystemType>();
 ```
 
