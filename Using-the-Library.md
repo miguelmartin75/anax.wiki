@@ -204,7 +204,7 @@ class MovementSystem
 public:
     		
      MovementSystem()
-         : Base(anax::ComponentFilter).requires<PositionComponent, VelocityComponent>())
+         : Base(anax::ComponentFilter().requires<PositionComponent, VelocityComponent>())
      {
      }
 			
@@ -214,7 +214,7 @@ public:
 				
         for(auto i : entities)
         {
-            process(*i, deltaTime);
+            process(i, deltaTime);
         }
     }
 
@@ -222,11 +222,11 @@ private:
     
     void process(Entity& e, double deltaTime)
     {
-        PositionComponent* positionComp = e.getComponent<PositionComponent>();
-        VelocityComponent* velocityComp = e.getComponent<VelocityComponent>();
+        PositionComponent& positionComp = e.getComponent<PositionComponent>();
+        VelocityComponent& velocityComp = e.getComponent<VelocityComponent>();
         		
         // translate the object
-        positionComp->position += velocityComp->velocity * deltaTime;
+        positionComp.position += velocityComp.velocity * deltaTime;
     }
 };
 ```
