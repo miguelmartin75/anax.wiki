@@ -3,6 +3,7 @@
 - [[What is an Entity System?]]
 - [[Getting Started]]
 - [[Using the Library]]
+- [[Integrating anax with CMake]]
 - [[Tutorials]]
 - [[Documentation]]
 - [[FAQ]]
