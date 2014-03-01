@@ -1,6 +1,6 @@
 Integrating anax with CMake is quite simple. You can either do it manually, or use the [`Findanax.cmake`][findanax] CMake module within the [`cmake/Modules`](../tree/master/cmake/Modules) directory.
 
-To use the Findanax.cmake module, use the following code:
+To use the [`Findanax.cmake`][findanax] module, use the following code:
 
 ```cmake
 # find anax
