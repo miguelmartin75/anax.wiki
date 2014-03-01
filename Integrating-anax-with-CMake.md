@@ -23,7 +23,7 @@ target_link_libraries(my_executable ${ANAX_LIBRARIES})
 
 >**NOTE:**
 >
-> Your `CMAKE_MODULE_PATH` directory must be set to the correct directory (which [`Findanax.cmake`][findanax] is located within), in order for `find_package(anax)` to work.
+> Your `CMAKE_MODULE_PATH` variable must be set to the correct directory, which [`Findanax.cmake`][findanax] is located within, in order for `find_package(anax)` to work (as `find_package(<X>)` looks for `Find<X>.cmake`).
 > You can do so with the following code:
 > ```cmake
 > set(CMAKE_MODULE_PATH ${CMAKE_CURRENT_SOURCE_DIR}/cmake/Modules)
