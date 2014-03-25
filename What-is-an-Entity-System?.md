@@ -12,7 +12,7 @@ An Entity (also known as a GameObject) represents an object inside of your game,
 typedef unsigned int Entity;
 ```
 
->However, I have not implemented it in this way, as I wanted this library easier to use with C++.
+>However, I have not implemented it in this way, as I wanted this library to be easy to use.
 
 # The Component
 
