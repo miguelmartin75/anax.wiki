@@ -1,10 +1,10 @@
 # Contents
 	
-	1. Who made this library?
-	2. What inspired you to make this library?
-	3. What is an Entity System
-        4. How is this library different from EntityX, what are the use cases where it is preferable?
-	5. How do I serialize my entities?
+    1. Who made this library?
+    2. What inspired you to make this library?
+    3. What is an Entity System
+    4. How is this library different from EntityX, what are the use cases where it is preferable?
+    5. How do I serialize my entities?
 
 # Who made this library?
 
