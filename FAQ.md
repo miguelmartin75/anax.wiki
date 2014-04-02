@@ -3,7 +3,7 @@
     1. Who made this library?
     2. What inspired you to make this library?
     3. What is an Entity System
-    4. How is this library different from EntityX, what are the use cases where it is preferable?
+    4. How is this library different from EntityX?
     5. How do I serialize my entities?
 
 # Who made this library?
@@ -24,7 +24,9 @@ The [Artemis Framework](http://gamadu.com/artemis/index.html) also originally sp
 [Here](What-is-an-Entity-System) is your answer.
 
 
-# How is this library different from EntityX, what are the use cases where it is preferable?
+# How is this library different from EntityX?
+
+> and what are the use cases where it is preferable?
 
 The only similarities between EntityX is the similar syntax to add systems, components, and to create entities and new (custom) components. Some of the implementation is similar (see below on entity handles, this is the only similar implementation detail, I believe), but for the most part it's quite different.
 
