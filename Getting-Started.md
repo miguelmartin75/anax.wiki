@@ -32,18 +32,15 @@ Where `<variable-name>` is the name of the variable and `<value>` is the value y
 
 Here are the available variables for the library's build:
 
-- `ANAX_32_BIT_ENTITY_IDS`
-    - A boolean to determine if you wish to use 32 bit entity IDs instead of 64 bits (`OFF` by default)
-- `ANAX_USE_VARIADIC_TEMPLATES`
-    - A boolean to determine whether or not to enable the use of variadic templates where appropriate in the library (`ON` by default)
-- `ANAX_VIRTUAL_DTORS_IN_COMPONENT`
-    - A boolean to determine whether or not to have virtual destructors within each component (`OFF` by default)
-- `BUILD_SHARED_LIBS`
-    - A boolean to represent whether to build shared libs (`ON` by default)
-- `BUILD_TESTS`*
-    - A boolean to determine if you wish to build tests or not (`OFF` by default)
--  `Boost_DIR`
-    - A string that contains the file path to your boost library (note: this is found automatically for you)
+
+| variable             | description |
+|:---------------------|:-------------------|
+| `ANAX_32_BIT_ENTITY_IDS` | A boolean to determine if you wish to use 32 bit entity IDs instead of 64 bits (`OFF` by default)
+| `ANAX_USE_VARIADIC_TEMPLATES` | A boolean to determine whether or not to enable the use of variadic templates where appropriate in the library (`ON` by default)
+| `ANAX_VIRTUAL_DTORS_IN_COMPONENT` | A boolean to determine whether or not to have virtual destructors within each component (`ON` by default)
+| `BUILD_SHARED_LIBS` | A boolean to represent whether to build shared libs (`ON` by default)
+| `BUILD_TESTS`* | A boolean to determine if you wish to build tests or not (`OFF` by default)
+| `Boost_DIR` | A string that contains the file path to your boost library (note: this is found automatically for you)
 
 *To run the tests, simply use the following command(s):
 
