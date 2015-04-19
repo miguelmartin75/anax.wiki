@@ -21,6 +21,7 @@ Here's a brief list of the common functions which will you will most likely use:
 
 - `refresh` - Refreshes the World (you must call this method every frame)
 - `createEntity` - Adds an entity to the World
+- `getEntity` - Returns an entity by index (you have to pass an index, not a whole id, ie: getEntity(e.getId().index) )
 - `killEntity` - Kills an entity
 - `addSystem` - Adds a system to the World
 - `removeSystem` - Removes a system from the World
