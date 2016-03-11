@@ -75,12 +75,12 @@ A component is an object that stores data for an Entity, all components are inhe
 
 ## Defining a Component
 
-To define your own component, you must publicly derive from the class `Component<T>`, where T is your component type. This follows the [curiously recurring template pattern](CPTP).
+To define your own component, you must publicly derive from the class `Component`, ~~where T is your component type. This follows the [curiously recurring template pattern](CPTP).~~
 
 
 ```c++
 class VelocityComponent
-	: public Component<VelocityComponent>
+	: public Component
 {
 public:
 
