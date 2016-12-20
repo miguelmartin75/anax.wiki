@@ -69,6 +69,12 @@ To remove an entity from a world, you must kill it. You may kill an entity by ca
 
 If you call the `kill` or `killEntity` methods. The entity and it's components will not be destroyed until the `refresh` method of the World is called.
 
+## Checking Entity State with `isValid` and `isActivated`
+
+An `Entity` object is really a wrapper with functions to work on the entity data stored in the `World` object. To make sure this wrapper is up to date and the underlying entity has not been killed since this wrapper was created, call `isValid`. `isValid` will return true only if the `Entity` object given has a valid reference to the data in the `World` object. This does not tell you anything about the state of the underlying entity.
+
+The entities in anax can be deactivated or activated. To check if an entity is activated, call `isActivated`. This will return false if `isValid` would return false.
+
 # Components
 
 A component is an object that stores data for an Entity, all components are inherited from the Component class.
