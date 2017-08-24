@@ -8,7 +8,7 @@ An Entity (also known as a GameObject) represents an object inside of your game,
 
 >Typically an Entity is represented by an identifier, which is usually a number (such as UUID or a plain old int). An Entity could be implemented with the following line of code:
 
->```c++
+```c++
 typedef unsigned int Entity;
 ```
 
